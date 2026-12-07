@@ -1,0 +1,21 @@
+# ATMO research dependencies
+# Identified from the source code of nine research notebooks.
+# This is not a frozen package-version record.
+# Google Colab provides its own managed environment.
+# Check compatibility before installing or upgrading packages.
+
+numpy
+pandas
+scikit-learn
+scipy
+torch
+transformers
+sentence-transformers
+huggingface-hub
+faiss-cpu
+bitsandbytes
+matplotlib
+openpyxl
+Pillow
+ipython
+pyarrow

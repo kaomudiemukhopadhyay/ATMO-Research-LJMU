@@ -1,0 +1,113 @@
+ATMO RESEARCH - EXECUTION ENVIRONMENT
+=====================================
+
+1. PRIMARY EXECUTION ENVIRONMENT
+
+I conducted my research using Google Colab with
+Google Drive for persistent research storage.
+
+The primary research directory is:
+
+/content/drive/MyDrive/ATMO_Research_v2
+
+Another researcher can use their own Google Drive
+account and create the same directory structure.
+
+2. HISTORICAL LOCATIONS
+
+The data preparation notebook defines two older
+research locations:
+
+/content/ATMO_Research
+/content/drive/MyDrive/ATMO_Research_archive
+
+These locations are retained in the original code
+to preserve the research record.
+
+Their declaration alone does not establish whether
+they are required for execution. The relevant data
+preparation logic should be reviewed before running it.
+
+3. PYTHON DEPENDENCIES
+
+The accompanying requirements.txt identifies 15
+external package families found during the source
+code review of nine research notebooks.
+
+The file is a dependency inventory, not a fully
+version-pinned environment.
+
+Exact historical package versions should be taken
+from recorded experimental manifests where available.
+
+Google Colab-specific modules are provided by the
+Colab environment and are not listed as ordinary
+standalone Python dependencies.
+
+The resource module is platform-dependent and may
+not be available in native Windows Python.
+
+4. HARDWARE REQUIREMENTS
+
+Data analysis, statistical evaluation and selected
+visualisation tasks may be performed using a CPU.
+
+Model inference, embedding generation and quantised
+model loading may require suitable GPU resources.
+
+The compatibility of PyTorch, CUDA, bitsandbytes
+and FAISS must be checked for the selected runtime.
+
+The faiss-cpu entry is a candidate CPU installation
+for the FAISS import. Its equivalence to the original
+runtime has not been independently verified.
+
+5. MODEL REPRODUCIBILITY
+
+The recorded model identifiers, model revisions,
+random seeds, frozen settings and experimental
+manifests should be retained.
+
+Installing newer packages or changing hardware may
+affect execution behaviour and numerical results.
+
+6. DATASET AND CACHE AVAILABILITY
+
+Dataset retrieval must follow the accompanying
+dataset source and licence documentation.
+
+Raw datasets, processed conversation records,
+model caches and annotation records are not
+automatically authorised for redistribution.
+
+Some experimental steps may require regeneration
+of inputs that are not included in the submission.
+
+7. REPRODUCIBILITY LEVELS
+
+Level 1:
+Inspection of research notebooks, methodology,
+reported findings, tables and figures.
+
+Level 2:
+Reproduction of selected analytical results,
+subject to the availability of required inputs.
+
+Level 3:
+Full experimental reproduction, subject to dataset
+access, model access, software compatibility,
+annotation evidence and hardware availability.
+
+8. LIMITATIONS
+
+All nine notebooks were reviewed for source-code
+dependencies and research directory references.
+
+This review did not execute the research cells.
+
+Full independent reproduction, native Windows
+execution and universal cross-device compatibility
+have not been verified.
+
+The original research settings and results were
+not changed during this documentation step.

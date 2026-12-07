@@ -1,0 +1,119 @@
+# ATMO RESEARCH — DATASET SOURCES AND LICENCES
+
+**Research project:** Adaptive Trust-Aware Multi-Agent Orchestration for Confidence-Guided Clarification and Human Escalation in Multilingual Customer Support Using Large Language Models
+
+**Programme:** MSc Data Science, Liverpool John Moores University
+
+**Date:** 4 December 2026
+
+**Revised:** 7 December 2026
+
+## 1. Purpose
+
+This document records the original dataset sources, their use in my research and the conditions that must be considered before sharing the research package.
+
+## 2. Bitext Customer Support Dataset
+
+Provider: Bitext Innovations
+
+Dataset version: v11
+
+Original source:
+https://github.com/bitext/customer-support-llm-chatbot-training-dataset
+
+Hugging Face:
+https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset
+
+Dataset size: 26,872 query-response pairs.
+
+Research purpose: Intent detection, confidence calibration, retrieval quality and trust-aware routing evaluation.
+
+Published dataset licence: Community Data License Agreement – Sharing, Version 1.0 (CDLA-Sharing-1.0).
+
+Redistribution must comply with the original licence and attribution requirements.
+
+## 3. MAIA-DQE
+
+Dataset: Dialogue Quality and Emotion Annotations for Customer Support Conversations.
+
+Original source:
+https://github.com/johndmendonca/MAIA-DQE
+
+Reference: Mendonça et al. (2023), Dialogue Quality and Emotion Annotations for Customer Support Conversations, GEM 2023.
+
+Research population: 10,297 turns.
+
+Research purpose: Dialogue quality, sentiment stability and trust-aware routing evaluation.
+
+Published repository licence: Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0).
+
+Official licence source:
+https://github.com/johndmendonca/MAIA-DQE/blob/main/LICENSE.md
+
+Licence terms:
+https://creativecommons.org/licenses/by-nd/4.0/
+
+The licence permits sharing of original licensed material subject to attribution and other applicable conditions. It does not grant permission to share adapted material.
+
+Independent research metrics and statistical findings are not automatically treated as adapted dataset material.
+
+Notebook outputs containing original or modified conversation text require assessment under the applicable licence and privacy conditions.
+
+Licence verification date: 7 December 2026.
+
+Public redistribution clearance for the complete notebook outputs has not yet been established.
+
+Public availability should not be treated as unrestricted redistribution permission.
+
+## 4. Multi2WOZ
+
+Original source:
+https://github.com/umanlp/Multi2WOZ
+
+Recorded repository commit: 0028008.
+
+Research files: Eight validation and test files covering Arabic, German, Russian and Chinese.
+
+Download method: Public Google Drive folder provided by the dataset repository.
+
+Research purpose: Cross-lingual consistency and multilingual reliability evaluation.
+
+Licence status: MIT repository licence reported. Its applicability to the downloaded dataset files requires confirmation.
+
+## 5. MultiWOZ 2.1
+
+Original source:
+https://github.com/budzianowski/multiwoz
+
+Dataset repository:
+https://doi.org/10.17863/CAM.41572
+
+Dataset version: 2.1.
+
+Research purpose: English dialogue context, supporting cross-lingual comparison and context quality evaluation.
+
+Repository licence: MIT.
+
+The applicability of the repository licence to the specific dataset archive must be confirmed before redistribution.
+
+## 6. Data provenance and reproducibility
+
+The original dataset providers retain their respective ownership and intellectual property rights.
+
+The research notebooks record dataset preparation, processing, evaluation settings and relevant integrity checks.
+
+The research uses separate dataset populations. It does not combine all six trust signals into a single common evaluation population.
+
+## 7. Data sharing and privacy
+
+Public dataset access does not automatically establish permission to redistribute the original data.
+
+Raw datasets and derived files containing original conversation text should only be shared where the applicable licence, privacy conditions and academic requirements permit it.
+
+Where redistribution permission remains unclear, original dataset links and retrieval instructions should be provided instead.
+
+## 8. Academic acknowledgement
+
+All third-party datasets are acknowledged through their original sources and relevant academic references.
+
+This document records dataset provenance and licence information. It does not grant additional redistribution rights or represent formal institutional approval.
